@@ -1,0 +1,14 @@
+# frontend
+node_modules/
+dist/
+.env
+
+# backend
+backend/target/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
